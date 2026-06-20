@@ -1,0 +1,39 @@
+h1{
+font-weight: bold;
+  font-style: italic;
+    text-align: center;
+    color: rgb(248, 235, 235);
+}
+    body {
+      font-family: sans-serif;
+      background-color: #b90a0a;
+      padding: 20px;
+      text-align: center;
+    }
+    table {
+      width: 90%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: rgb(250, 231, 231);
+    }
+    th, td {
+      border: 1px solid #614a4a;
+      padding: 10px;
+      color: white;
+    }
+    th {
+      background-color: #940505;
+    }
+    input[type="text"] {
+      padding: 5px;
+      margin: 5px;
+      color: #a70f0f;
+    }
+    button {
+      margin: 2px;
+      padding: 5px 10px;
+      background-color: rgb(190, 4, 4);
+      border: 1px solid #0a0a0a;
+      cursor: pointer;
+      color: white;
+    }

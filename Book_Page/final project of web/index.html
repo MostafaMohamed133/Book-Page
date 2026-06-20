@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> my project </title>
+  <link rel="stylesheet" href="index.css">
+  <script src="index.js"></script>
+</head>
+<body>
+  <h1> Welecome To My Form </h1>
+  <div>
+    <input type="text" id="title" placeholder="Title">
+    <input type="text" id="data" placeholder="Data">
+    <button onclick="getrow()" border="2">Add</button> <br>
+    <button onclick="loadFromAPI()" border="2">Load from API</button> <br>
+  </div>
+
+  <table id="Table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Data</th>
+        <th>Controle</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</body>
+</html>
